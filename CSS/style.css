@@ -28,7 +28,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 82px;
-  scroll-snap-type: y proximity;
+  scroll-snap-type: none;
 }
 
 body {
@@ -65,9 +65,22 @@ h2 {
 }
 
 .section-wrap {
-  padding-top: 48px;
-  padding-bottom: 54px;
-  scroll-snap-align: start;
+  padding-top: 28px;
+  padding-bottom: 40px;
+  scroll-snap-align: none;
+}
+
+/* Espaciado consistente en todas las secciones de contenido */
+.section-wrap.skills-section,
+.section-wrap.certifications-section,
+.section-wrap.projects-section {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.section-wrap.contact-section {
+  padding-top: 24px;
+  padding-bottom: 32px;
 }
 
 .container, .section-wrap {
@@ -137,7 +150,7 @@ body.light-theme {
   }
 }
 
-/* ============ RESPONSIVE ============ */
+
 
 /* TABLET - 992px */
 @media (max-width: 992px) {
@@ -170,9 +183,13 @@ body.light-theme {
     scroll-padding-top: 64px;
   }
 
-  .section-wrap {
+  .section-wrap,
+  .section-wrap.skills-section,
+  .section-wrap.certifications-section,
+  .section-wrap.projects-section,
+  .section-wrap.contact-section {
     padding-top: 24px;
-    padding-bottom: 40px;
+    padding-bottom: 32px;
   }
 
   /* Navbar y Hero sin huecote */
@@ -300,5 +317,52 @@ body.light-theme {
   .hero-buttons {
     margin-top: 18px !important;
     gap: 12px !important;
+  }
+}
+
+.animaciones-activas [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.animaciones-activas [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animaciones-activas [data-reveal],
+  .animaciones-activas [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@keyframes reboteChico {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.hero-image,
+.about-img,
+.certifications-image,
+.contact-image {
+  animation: reboteChico 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image,
+  .about-img,
+  .certifications-image,
+  .contact-image {
+    animation: none;
   }
 }

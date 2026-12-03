@@ -9,7 +9,7 @@ function field(label, id, type, placeholder) {
 
 export function renderContact() {
   return /* html */ `
-    <section class="section-wrap container contact-section" id="contacto">
+    <section class="section-wrap container contact-section" id="contacto" data-reveal>
       <div class="contact-heading">
         <p class="eyebrow">¿Creamos algo juntos?</p>
         <h2>¡Ponte en <span>contacto!</span></h2>

@@ -3,9 +3,10 @@ export function renderHero() {
     <section class="hero section-wrap container" id="inicio">
       <div class="hero-copy">
         <div class="social-links">        
-          <a href="https://github.com/isaaccazalem" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="./assets/icons/github.png" alt="Instagram" /></a>
-          <a href="https://www.linkedin.com/in/isaaccm1/" target="_blank" rel="noopener noreferrer" aria-label="Linkedin"><img src="./assets/icons/linkedin.png" alt="Instagram" /></a>
-          <a href="https://www.credly.com/users/isaac-cazales-merino" target="_blank" rel="noopener noreferrer" aria-label="Credly"><img src="./assets/icons/credly.png" alt="YouTube" /></a>
+          <a href="https://github.com/isaaccazalem" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="./assets/icons/github.png" alt="GitHub" /></a>
+          <a href="https://www.linkedin.com/in/isaaccm1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="./assets/icons/linkedin.png" alt="LinkedIn" /></a>
+          <a href="https://www.credly.com/users/isaac-cazales-merino" target="_blank" rel="noopener noreferrer" aria-label="Credly"><img src="./assets/icons/credly.png" alt="Credly" /></a>
+          <a href="https://learn.microsoft.com/en-us/users/isaaccazalesmerino-0835/" target="_blank" rel="noopener noreferrer" aria-label="Microsoft Learn"><img src="./assets/icons/microsoft.png" alt="Microsoft Learn" /></a>
           <a href="https://www.tiktok.com/@nekosandxtr1" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="./assets/icons/tik-tok.png" alt="TikTok" /></a>
           <span class="social-icon" title="Me gustan los gatos">
              <img src="./assets/icons/gato.png" alt="Gato" />
@@ -23,7 +24,7 @@ export function renderHero() {
         </p>
 
         <div class="hero-buttons">
-          <a class="btn btn-primary-custom" href="#contacto">✉ Hablemos</a>
+          <a class="btn btn-primary-custom" href="#contacto">Descargar CV</a>
           <a class="btn btn-outline-custom" href="#proyectos">Ver proyectos ↗</a>
         </div>
       </div>

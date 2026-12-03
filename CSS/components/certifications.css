@@ -3,8 +3,8 @@
   grid-template-columns: 1.1fr 0.9fr;
   gap: 5%;
   align-items: center;
-  padding-top: 100px;
-  padding-bottom: 90px;
+  padding-top: 28px;
+  padding-bottom: 40px;
 }
 
 .certifications-section h2 {
@@ -26,7 +26,7 @@
   grid-template-columns: 42px 1fr auto;
   gap: 14px;
   align-items: center;
-  padding: 21px 8px;
+  padding: 16px 8px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -74,7 +74,7 @@
 
 .certifications-image {
   width: 100%;
-  max-width: 460px;
+  max-width: 420px;
   height: auto;
 }
 

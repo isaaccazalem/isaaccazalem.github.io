@@ -1,6 +1,6 @@
 export function renderCertifications() {
   return /* html */ `
-    <section class="section-wrap container certifications-section" id="certificaciones">
+    <section class="section-wrap container certifications-section" id="certificaciones" data-reveal>
       <div class="certifications-copy">
         <p class="eyebrow">Logros</p>
         <h2>Certificaciones <span>y cursos</span></h2>

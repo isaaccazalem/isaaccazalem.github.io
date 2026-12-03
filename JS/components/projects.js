@@ -36,7 +36,7 @@ export function renderProjects() {
       desc: "Un sitio adaptable para mostrar perfil y trabajos.",
       tags: ["HTML", "CSS", "JavaScript"],
       code: "#contacto",
-      demo: "#contacto",
+      demo: "#https://rulox710.github.io/generation-hackaton-1/",
     },
     {
       img: "./assets/img/erp.png",
@@ -49,7 +49,7 @@ export function renderProjects() {
   ];
 
   return /* html */ `
-    <section class="section-wrap container projects-section" id="proyectos">
+    <section class="section-wrap container projects-section" id="proyectos" data-reveal>
       <div class="section-title-row">
         <div>
           <p class="eyebrow">Selección de trabajos</p>

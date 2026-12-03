@@ -1,6 +1,6 @@
 export function renderAbout() {
   return `
-    <section class="section-wrap container about-section" id="sobre-mi">
+    <section class="section-wrap container about-section" id="sobre-mi" data-reveal>
       <div class="about-art">
         <img class="about-img" src="assets/img/about.png" alt="Sobre mí" />
       </div>

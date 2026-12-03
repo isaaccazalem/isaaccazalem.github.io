@@ -1,5 +1,5 @@
 .projects-section {
-  padding-top: 110px;
+  padding-top: 28px;
 }
 
 .section-title-row {
@@ -31,13 +31,16 @@
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(14px, 2vw, 22px);
 }
 
 .project-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  height: 100%;
   overflow: hidden;
   border-radius: 20px;
   border: 1px solid var(--line);
@@ -52,7 +55,7 @@
 
 /* Imagen de la card - para capturas de web */
 .project-media {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   height: auto;
   overflow: hidden;
   flex-shrink: 0;
@@ -71,7 +74,7 @@
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 19px;
+  padding: clamp(14px, 1.5vw, 19px);
 }
 
 .project-info h3 {
@@ -91,6 +94,7 @@
 
 .tags {
   display: flex;
+  flex-wrap: wrap;
   gap: 7px;
   margin: 15px 0;
 }
@@ -137,11 +141,7 @@
 
 @media (max-width: 991px) {
   .project-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .project-card:last-child {
-    display: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -155,11 +155,7 @@
   }
 
   .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .project-card:last-child {
-    display: block;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .project-media {
