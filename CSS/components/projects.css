@@ -199,3 +199,12 @@
     display: none !important;
   }
 }
+
+.project-links a {
+  color: var(--accent-2);
+  font-size: .83rem;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}

@@ -15,7 +15,7 @@ function projectCard(project) {
 
         <div class="project-links">
           <span>Code</span>
-          <span>Live Demo ↗</span>
+          ${project.demo ? `<a href="${project.demo}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>` : `<span class="project-demo-pending">Live Demo ↗</span>`}
         </div>
       </div>
     </article>
@@ -29,6 +29,7 @@ export function renderProjects() {
       title: "Landing de tienda de deportes",
       desc: "Una página para motivar a los usuarios a participar en actividades deportivas y actividad fisica.",
       tags: ["HTML", "CSS", "Bootstrap"],
+      demo: "https://rulox710.github.io/generation-hackaton-1/",
     },
     {
       img: "./assets/img/portafolio.png",
@@ -36,7 +37,7 @@ export function renderProjects() {
       desc: "Un sitio adaptable para mostrar perfil y trabajos.",
       tags: ["HTML", "CSS", "JavaScript"],
       code: "#contacto",
-      demo: "#https://rulox710.github.io/generation-hackaton-1/",
+      demo: "https://isaaccazalem.github.io/",
     },
     {
       img: "./assets/img/erp.png",
@@ -44,7 +45,7 @@ export function renderProjects() {
       desc: "ERP para clínicas dentales.",
       tags: ["HTML", "CSS", "Bootstrap"],
       code: "#contacto",
-      demo: "#contacto",
+      demo: "https://devscom.net",
     },
   ];
 

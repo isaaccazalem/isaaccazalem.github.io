@@ -7,7 +7,7 @@ export function renderSkills() {
       <div class="skill-grid">
         <article class="skill-item" data-skill="90">
           <div class="skill-heading">
-            <span class="skill-icon">▣</span>
+            <span class="skill-icon"><img src="./assets/icons/java.png" alt="" /></span>
             <div>
               <h3>Java</h3>
               <small>Programación orientada a objetos</small>
@@ -21,7 +21,7 @@ export function renderSkills() {
 
         <article class="skill-item" data-skill="85">
           <div class="skill-heading">
-            <span class="skill-icon">⌘</span>
+            <span class="skill-icon"><img src="./assets/icons/sql.png" alt="" /></span>
             <div>
               <h3>SQL</h3>
               <small>Base de datos</small>
@@ -35,7 +35,7 @@ export function renderSkills() {
 
         <article class="skill-item" data-skill="70">
           <div class="skill-heading">
-            <span class="skill-icon">JS</span>
+            <span class="skill-icon"><img src="./assets/icons/nodejs.png" alt="" /></span>
             <div>
               <h3>Node.js</h3>
               <small>Entorno de ejecución para JavaScript</small>
@@ -49,7 +49,7 @@ export function renderSkills() {
 
         <article class="skill-item" data-skill="75">
           <div class="skill-heading">
-            <span class="skill-icon">B</span>
+            <span class="skill-icon"><img src="./assets/icons/bootstrap.svg" alt="" /></span>
             <div>
               <h3>Bootstrap</h3>
               <small>Diseño adaptable</small>
@@ -63,7 +63,7 @@ export function renderSkills() {
 
         <article class="skill-item" data-skill="65">
           <div class="skill-heading">
-            <span class="skill-icon">⌥</span>
+            <span class="skill-icon"><img src="./assets/icons/github.png" alt="" /></span>
             <div>
               <h3>Git</h3>
               <small>Control de versiones</small>
@@ -77,7 +77,7 @@ export function renderSkills() {
 
         <article class="skill-item" data-skill="70">
           <div class="skill-heading">
-            <span class="skill-icon">◈</span>
+            <span class="skill-icon"><img src="./assets/icons/scrum.png" alt="" /></span>
             <div>
               <h3>Scrum</h3>
               <small>Metodología de desarrollo</small>

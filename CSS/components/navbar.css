@@ -120,3 +120,9 @@ body {
     width: calc(100% - 16px);
   }
 }
+/* Mantiene visible el logo al pasar el cursor en modo oscuro */
+body:not(.light-theme) .navbar-brand:hover,
+body:not(.light-theme) .navbar-brand:focus {
+  color: var(--accent-2);
+}
+

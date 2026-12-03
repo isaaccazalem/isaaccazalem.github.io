@@ -24,7 +24,7 @@ export function renderHero() {
         </p>
 
         <div class="hero-buttons">
-          <a class="btn btn-primary-custom" href="#contacto">Descargar CV</a>
+          <a class="btn btn-primary-custom" href="./cv/cvisaac.pdf" download="cvisaac.pdf">Descargar CV</a>
           <a class="btn btn-outline-custom" href="#proyectos">Ver proyectos ↗</a>
         </div>
       </div>

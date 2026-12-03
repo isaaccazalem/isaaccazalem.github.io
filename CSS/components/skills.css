@@ -23,12 +23,12 @@
 }
 
 .skill-icon {
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40px;
   display: grid;
   place-items: center;
-  border-radius: 12px;
-  background: #9749ff24;
+  border-radius: 5px;
+  background: #d1b6f2;
   color: var(--accent-2);
   font-weight: 700;
 }
@@ -88,3 +88,22 @@
     margin-top: 26px;
   }
 }
+
+.skill-icon {
+  transition: transform 0.45s ease;
+}
+
+.skill-icon:hover {
+  transform: translateY(-4px) rotate(360deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-icon {
+    transition: none;
+  }
+
+  .skill-icon:hover {
+    transform: none;
+  }
+}
+
