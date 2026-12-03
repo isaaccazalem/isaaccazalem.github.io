@@ -22,6 +22,17 @@ mount("projects", renderProjects);
 mount("contact", renderContact);
 mount("footer", renderFooter);
 
+const mascotHost = document.getElementById("mascota");
+if (mascotHost && window.PageMascot) {
+  window.PageMascot.createMascot(mascotHost, {
+    directions: "https://koboyo.com/page-mascot/mascots/cat-directions.webp",
+    reactions: "https://koboyo.com/page-mascot/mascots/cat-reactions.webp",
+    size: window.matchMedia("(max-width: 700px)").matches ? 88 : 112,
+    label: "gatito",
+    className: "mascota-portafolio"
+  });
+}
+
 initPreloader();
 initSkills();
 initAnimaciones();

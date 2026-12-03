@@ -167,3 +167,24 @@
     font-size: 1.3rem;
   }
 }
+
+#mascota {
+  position: fixed;
+  right: 20px;
+  bottom: 18px;
+  z-index: 900;
+}
+
+.mascota-portafolio:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 4px;
+}
+
+
+@media (max-width: 700px) {
+  #mascota {
+    right: 10px;
+    bottom: 10px;
+  }
+}
+
